@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VinzzAsistent AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Logo Bulan -->
+  <div class="logo-container">
+    <div class="logo-moon"></div>
+    <div class="logo-text">VINZZTAMVANN</div>
+  </div>
+
+  <!-- Chat -->
+  <div class="chat-container">
+    <div id="chat-box"></div>
+    <div class="input-area">
+      <input type="text" id="user-input" placeholder="Tulis pesan...">
+      <button id="send-btn">Kirim</button>
+      <button id="voice-btn">🎤</button>
+      <button id="image-btn">🖼️</button>
+      <button id="photo-btn">📷</button>
+      <input type="file" id="photo-input" accept="image/*" capture="environment" style="display:none;">
+    </div>
+  </div>
+
+  <!-- Pengaturan -->
+  <button id="settings-btn">⚙️</button>
+  <div id="settings-menu" class="hidden">
+    <button id="donate-btn">Donasi</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
